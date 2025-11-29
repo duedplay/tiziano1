@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ayudemos a Yosman Guzmán</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', sans-serif;
+      background: #0c0c0c;
+      color: #f2f2f2;
+      overflow-x: hidden;
+    }
+
+    /* Animación suave */
+    .fade {
+      opacity: 0;
+      transform: translateY(10px);
+      animation: fadeIn 1.2s ease forwards;
+    }
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+    }
+    header h1 {
+      font-size: 2.8rem;
+      margin: 0;
+      font-weight: 600;
+    }
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.8;
+    }
+
+    .container {
+      max-width: 750px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .card {
+      background: #111;
+      padding: 30px;
+      border-radius: 16px;
+      margin-bottom: 25px;
+      border: 1px solid #1c1c1c;
+      box-shadow: 0 0 20px rgba(255,255,255,0.05);
+    }
+
+    .card h2 {
+      margin-top: 0;
+      font-size: 1.6rem;
+      font-weight: 500;
+    }
+
+    .card p {
+      line-height: 1.6rem;
+      opacity: 0.9;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 28px;
+      margin-top: 12px;
+      background: #1e88e5;
+      color: white;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+
+    .btn:hover {
+      background: #42a5f5;
+    }
+
+    .img-box {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .img-box img {
+      width: 100%;
+      border-radius: 16px;
+      opacity: 0.95;
+    }
+
+    /* Barra de progreso */
+    .progress-section {
+      margin: 40px 0;
+      padding: 20px;
+      background: #151515;
+      border-radius: 14px;
+      border: 1px solid #222;
+    }
+
+    .progress-text {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      font-size: 0.95rem;
+    }
+
+    .progress-bar {
+      width: 100%;
+      height: 14px;
+      border-radius: 10px;
+      background: #333;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%; /* Cambiá este número para simular progreso */
+      background: #1e88e5;
+      transition: width 0.5s ease;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      font-size: 0.9rem;
+      opacity: 0.6;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="fade">
+    <h1>Ayudemos a Yosman Guzmán</h1>
+    <p>Campaña solidaria para apoyar su recuperación</p>
+  </header>
+
+  <div class="container fade">
+
+    <div class="img-box">
+      <img src="https://images.unsplash.com/photo-1584467735871-b0f9f3f4f6f8" alt="Imagen solidaria" />
+    </div>
+
+    <div class="progress-section">
+      <div class="progress-text">
+        <span>Progreso: 0%</span>
+        <span>Meta: $500 USD</span>
+      </div>
+      <div class="progress-bar">
+        <div class="progress-fill"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>¿Qué pasó?</h2>
+      <p>Yosman Guzmán tuvo un accidente de tránsito donde tuvo una fractura grave en el fémur izquierdo hace más de dos semanas y no lo han podido operar ya que necesitan un donante de sangre y comprar algunos equipos necesarios para dicha operación, cualquier ayuda en estos momentos es útil! 
+Muchas gracias por colaborar.</p>
+    </div>
+
+    <div class="card">
+      <h2>Destino de los fondos</h2>
+      <p>Todo lo recaudado será destinado a tratamientos, medicación y rehabilitación.</p>
+    </div>
+
+    <div class="card">
+      <h2>Cómo colaborar</h2>
+      <p>Podés donar mediante Carmen Elena Díaz c.i13916945 Banco de Venezuela cuenta corriente 0102-0617-1500-0016-1253. Teléfono personal 04162011854.</p>
+      <a class="btn" href="#">Donar ahora</a>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>Gracias por tu apoyo ❤️</p>
+  </footer>
+
+</body>
+</html>
